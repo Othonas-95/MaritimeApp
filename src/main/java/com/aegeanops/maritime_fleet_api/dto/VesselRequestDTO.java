@@ -6,7 +6,7 @@ import jakarta.validation.constraints.*;
 
 import java.math.BigDecimal;
 
-public record VesselRequest(
+public record VesselRequestDTO(
         @NotBlank(message = "IMO number is required")
         @Pattern(regexp = "\\d{7}", message = "IMO number must be exactly 7 digits")
         String imoNumber,

@@ -6,7 +6,7 @@ import com.aegeanops.maritime_fleet_api.entity.enums.VesselType;
 
 import java.math.BigDecimal;
 
-public record VesselResponse(
+public record VesselResponseDTO(
         Long id,
         String imoNumber,
         String name,
@@ -14,8 +14,8 @@ public record VesselResponse(
         BigDecimal dwtCapacity,
         VesselStatus status
 ) {
-    public static VesselResponse from(Vessel vessel) {
-        return new VesselResponse(
+    public static VesselResponseDTO from(Vessel vessel) {
+        return new VesselResponseDTO(
                 vessel.getId(),
                 vessel.getImoNumber(),
                 vessel.getName(),
